@@ -56,12 +56,12 @@ Pipeline Workflow Overview
 7. README Sync Status Update
    Workflow automatically replaces metadata blocks using anchors:
 <!-- SYNC_STATUS_BEGIN -->
-Last sync: 2026-12-24 12:09 UTC
+Last sync: 2026-12-24 21:51 UTC
 Rule count: 88007
 <!-- SYNC_STATUS_END -->
 
    <!-- REMOVALS_BEGIN -->
-🕒 Last rule cleanup: 2026-12-24 12:09 UTC
+🕒 Last rule cleanup: 2026-12-24 21:51 UTC
 ✅ No invalid rules removed in the latest sync.
 <!-- REMOVALS_END -->
 
